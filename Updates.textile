@@ -51,7 +51,7 @@ Bonuses:
 Spear (Bugged):
 - Attack speed: 2.5
 Bonuses:
--5% more damage to armoured players(+5% for each armour piece they have equipped)
+-5% more damage to armoured players (+5% for each armour piece they have equipped)
 -Disables shields for 1 second
 -50% more damage if there is no item in your offhand
 Also included are:
