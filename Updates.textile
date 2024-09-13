@@ -1,3 +1,7 @@
+Season - 4 Quick Update Patch Notes
+-VeinMiner
+Holding Crouch while using tool to breaks multiple ores/wood blocks at a time.
+
 Season - 4 
 -BuildersWand
 Craftable Wand to help build repetitive structures.
