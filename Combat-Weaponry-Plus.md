@@ -33,6 +33,19 @@ Prismarine
 
 ![image](https://github.com/user-attachments/assets/6a275ec3-616f-4749-bb63-216faa1b3fc3)
 
+Crafting Prismarine Ingot
+
+![image](https://github.com/user-attachments/assets/085a4d70-a97f-4bcf-9140-b9dec945fc15)
+
+Upgrading Weapons to Prismarine
+
+![image](https://github.com/user-attachments/assets/e62aa7c0-ef26-406c-9329-44c78992b855)
+
+
+
+
+
+
 
 
 
