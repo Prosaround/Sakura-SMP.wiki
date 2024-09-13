@@ -4,7 +4,7 @@ Season - 1
 Season - 2
 -Vanilla
 
-Season - 3 Patch Notes
+Season - 3
 -Angel Chest
 -BetterBeaconRange
 -Big Door
