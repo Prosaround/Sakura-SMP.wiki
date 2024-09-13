@@ -1,24 +1,3 @@
-Season - 1
--Vanilla
-
-Season - 2
--Vanilla
-
-Season - 3
--Angel Chest
--BetterBeaconRange
--Big Door
--BloodyMess
--ChestSort
--ChocoCoords
--Chunky
--FancyWayStones
--FarmingUpgrade
--GSit
--InvisibleItemFrames
--SmoothSleep
--TAB
-
 Season - 4 
 -BuildersWand
 Craftable Wand to help build repetitive structures.
@@ -59,3 +38,25 @@ Also included are:
 - Chainmail armour crafting recipes
 - Charms (gives stat buffs when held in offhand)
 - New bows
+
+Season - 3
+-Angel Chest
+-BetterBeaconRange
+-Big Door
+-BloodyMess
+-ChestSort
+-ChocoCoords
+-Chunky
+-FancyWayStones
+-FarmingUpgrade
+-GSit
+-InvisibleItemFrames
+-SmoothSleep
+-TAB
+
+Season - 2
+-Vanilla
+
+Season - 1
+-Vanilla
+
