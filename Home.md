@@ -3,13 +3,15 @@ Welcome to the Sakura-SMP wiki!
 
 This is a Private Server for my friends and I. It will be showcasing updates and what I have added to my own server. I do not own/create all of the content that has been added in the server. It's made for fun.
 
+Recommended:
+
+[Haven Bags](https://github.com/Prosaround/Sakura-SMP/wiki/Haven-Bags)
+
 Check here for:
 
 [Updates](Updates)
 
 [Combat Weaponry Plus](https://github.com/Prosaround/Sakura-SMP/wiki/Combat-Weaponry-Plus)
-
-[Haven Bags](https://github.com/Prosaround/Sakura-SMP/wiki/Haven-Bags)
 
 Here are some banners from previous seasons. :)
 
