@@ -41,6 +41,22 @@ Upgrading Weapons to Prismarine
 
 ![image](https://github.com/user-attachments/assets/e62aa7c0-ef26-406c-9329-44c78992b855)
 
+Vessel Sword (Dropped from Wither Skeleton)
+
+![image](https://github.com/user-attachments/assets/4fb85b9b-cf9e-4a2b-b2a2-959b79115c28)
+
+Infused Vessel (Killing a wither with the Vessel upgrades the sword to an Infused Vessel)
+
+![image](https://github.com/user-attachments/assets/bacc686d-d0be-4541-b5c4-c83c64af3369)
+
+Cursed Vessel (Killing the ender dragon with the Vessel upgrades the sword to a Cursed Vessel)
+
+![image](https://github.com/user-attachments/assets/0b089975-ca59-416f-b06a-f1293ef2b9d6)
+
+
+
+
+
 
 
 
