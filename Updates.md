@@ -1,6 +1,8 @@
-<html>
-<body>
-<!--StartFragment-->
+Season - 1
+-Vanilla
+Season - 2
+-Vanilla
+
 Season - 3 Patch Notes
 
 -Angel Chest
@@ -28,7 +30,3 @@ Season - 3 Patch Notes
 -SmoothSleep
 
 -TAB
-
-<!--EndFragment-->
-</body>
-</html>
