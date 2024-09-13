@@ -6,3 +6,13 @@ This is a Private Server for my friends and I. It will be showcasing updates and
 Check here for:
 
 [Updates](Updates)
+
+Here are some banners from previous seasons. :)
+
+![Season 4](https://media.discordapp.net/attachments/1136843517730230342/1187150174087290901/image.png?ex=66e55c81&is=66e40b01&hm=b5139eedaac6b6f86d27762f8348519ef3adf6c719219d594972a913c91fea86&=&format=webp&quality=lossless&width=550&height=307)
+
+![Season 5](https://media.discordapp.net/attachments/1136843517730230342/1218769205680148600/image.png?ex=66e508c6&is=66e3b746&hm=d559b8f783034894428c31490dcbb0167d0770a2502d382d1fd8b79f72968d7c&=&format=webp&quality=lossless&width=550&height=294)
+
+![Season 5](https://media.discordapp.net/attachments/1136843517730230342/1243856508798898228/image.png?ex=66e555a5&is=66e40425&hm=67f57ee7555d68af169e623e8a4b5772a2ba476ba15323d742b8feb65b879681&=&format=webp&quality=lossless&width=550&height=292)
+
+![Season 5](https://media.discordapp.net/attachments/1136843517730230342/1271464924631273534/image.png?ex=66e4eb3c&is=66e399bc&hm=00788e5eadf6dfff832414243b7a40ce5c4d795f2c8b4265f2b58e18cd2b52bd&=&format=webp&quality=lossless&width=550&height=292)
