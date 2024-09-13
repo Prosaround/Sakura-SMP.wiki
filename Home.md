@@ -7,7 +7,7 @@ Check here for:
 
 [Updates](Updates)
 
-[Combat Weaponry Plus](Combat Weaponry Plus Items)
+[Combat Weaponry Plus](Combat Weaponry Plus)
 
 Here are some banners from previous seasons. :)
 
