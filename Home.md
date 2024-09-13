@@ -7,7 +7,7 @@ Check here for:
 
 [Updates](Updates)
 
-[Combat Weaponry Plus](Combat Weaponry Plus)
+[Combat Weaponry Plus](https://github.com/Prosaround/Sakura-SMP/wiki/Combat-Weaponry-Plus)
 
 Here are some banners from previous seasons. :)
 
