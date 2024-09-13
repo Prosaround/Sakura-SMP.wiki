@@ -5,6 +5,8 @@ This is a Private Server for my friends and I. It will be showcasing updates and
 
 Recommended:
 
+[Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Bosses)
+
 [Haven Bags](https://github.com/Prosaround/Sakura-SMP/wiki/Haven-Bags)
 
 [Quarrys](https://github.com/Prosaround/Sakura-SMP/wiki/Quarry)
