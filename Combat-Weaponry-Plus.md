@@ -53,6 +53,16 @@ Cursed Vessel (Killing the ender dragon with the Vessel upgrades the sword to a 
 
 ![image](https://github.com/user-attachments/assets/0b089975-ca59-416f-b06a-f1293ef2b9d6)
 
+Awakened Infused Vessel
+
+![image](https://github.com/user-attachments/assets/6b56f404-1337-4b83-8413-09bc5144ded2)
+
+Awakened Cursed Vessel
+
+![image](https://github.com/user-attachments/assets/0a23d30c-d9cd-4691-a7b0-caee3a44afe0)
+
+
+
 
 
 
