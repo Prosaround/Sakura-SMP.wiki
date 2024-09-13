@@ -7,6 +7,8 @@ Recommended:
 
 [Haven Bags](https://github.com/Prosaround/Sakura-SMP/wiki/Haven-Bags)
 
+[Quarrys](https://github.com/Prosaround/Sakura-SMP/wiki/Quarry)
+
 Check here for:
 
 [Updates](Updates)
