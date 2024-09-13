@@ -18,3 +18,44 @@ Season - 3
 -InvisibleItemFrames
 -SmoothSleep
 -TAB
+
+Season - 4 Pre-release Patch Notes
+-BuildersWand
+Craftable Wand to help build repetitive structures.
+-CombatWeaponryPlus
+Knife:
+- Attack speed: 3
+Bonuses:
+-100% more damage to players without a chestplate
+-Getting 3 consecutive hits gives strength I
+Rapier(Bugged):
+- Attack speed: 1.9
+Bonuses:
+-5% more damage to armored players(+5% for each armor piece they have equipped)
+-Disables shields for 2 seconds
+Katana:
+- Attack speed: 1.7
+Bonuses:
+-50% more damage if there is no item in your offhand
+-Slightly increases movement speed
+-20% chance for a hit to do 10% more damage when there is no item in your offhand
+Scythe:
+- Attack speed: 1
+Bonuses:
+-50% more damage if there is no item in your offhand
+-50% more damage to players without a chestplate
+Longsword:
+- Attack speed: 1.2
+Bonuses:
+-50% more damage if there is no item in your offhand
+Spear(Bugged):
+- Attack speed: 2.5
+Bonuses:
+-5% more damage to armored players(+5% for each armor piece they have equipped)
+-Disables shields for 1 second
+-50% more damage if there is no item in your offhand
+Also included are:
+- Plated chainmail armor (Iron armor with diamond stats)
+- Chainmail armor crafting recipes
+- Charms (gives stat buffs when held in offhand)
+- New bows
