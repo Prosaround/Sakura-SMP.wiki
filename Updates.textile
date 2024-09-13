@@ -1,3 +1,160 @@
+Season - 6 live
+https://youtu.be/CQh3PJu3W5o
+
+Season - 6 Trailer
+Surprise! https://youtu.be/dXy6X9Mm4Zc
+
+Season - 6 Short Film
+In case you missed it here is the reveal! https://youtu.be/MBiv31m9Dxk
+
+Pre Season - 6
+Since the main Server is down for the Season 6 Update. Here's a Pre-Season EVENT
+We will have Minecraft 1.21.1 up as a brand new Vanilla Server!
+HARDCORE mode will be on. Try NOT to die.
+Drive in and discover the new updates and find the Trial Chambers to receive the new Mace materials.
+
+Season - 5 RELEASE
+FINALE is here! 
+Have a look around and see what's new.
+Notable changes:
+New Season Ender Boss
+New Bosses
+New weapons
+New Special Shield
+Special Event after Maintenance. 
+Recommendations
+Full Prismarine Armor or higher.
+Equipped with craftable weapon Leap of Faith
+Golden Apples/Store bought Elixir of Power
+
+Season 5 - Area Update
+Have a look around and see what's new.
+Notable changes:
+New Boss
+New weapon
+New Special Tool
+
+Season 5 - Update
+- Catacombs Boss Nerfed (Still recommend a party with a Tank to fight.
+- New Visual Update for New Item rarities.
+- Performance updates for mobs in world
+- Buffed the amount of coins you get from selling 3 Star Bugs.
+
+Season - 5
+Have a look around and see what's new.
+Notable changes:
+Over 30+ New Mobs
+Over 20+ New Items to collect
+Over 100+ Free Decorations in IKEA at WTC
+Bug Collection Mechanic
+Bosses (COMING SOON)
+Currency System
+Preparation for the new season is over.
+Recommend having SEASON 4 gear+
+
+PRE SEASON - 5 Update
+-Added new decorations
+
+-Mobs Level Adjusted to Season
+
+-Updated CombatWeaponryPlus
+This updates and fixes the Prismarine Armor
+Fixes most weapons stats
+New Textures for some weapons
+Added Prismarine upgrade for all CombatWeaponry Weapons
+New Fire Weapons for trade
+
+-All Season Special mobs will drop a Boss Summon Item
+
+Season - 5 Update
+- Added a trader for Pyramid boss item drops
+- Havenbags crafting bug fix
+
+Season - 5 Update
+- Veinminer works on Deepslate. Recommened to set pattern to Tunnel for ease of use. Command: /veinminer pattern veinminer:tunnel
+- LevelledMobs Level cap has been increased to 12.
+Other updates
+Chestsort Updated
+LevelledMobs Updated
+GSits Updated
+
+SEASON - 4 RELEASE
+GEAR UP AND TAKE ON THE FIRST WONDER!
+Meet up at the guild when everyone is on,
+then we venture across the lands to find what has happened to the first wonder.
+Recommended to have:
+- Full Prot IV Emerald/Netherite Armor
+- Respiration III
+- Shield
+- Instant Healing
+- A LOT of food
+Rules:
+- **IF** using shaders, USE only 1.17+ updated ones.
+
+Season - 4 Update
+-QuarryPlugin
+The quarry is a block that digs out land. The setup is simple, place four redstone torches to mark where the quarrying will occur, then place a quarry block which will start the digging process.
+
+Season - 4 Hot Fix
+-Nerfed all Raid related Mobs for Farming Purposes
+
+Season - 4 Update
+-Increased Emerald Armor Health Bonus 1 -> 5
+Allowing a full bar of HP when equipped with full set.
+MUST craft a NEW set to get item changes.
+Season - 4 QOL Update
+-HeadDataBase
+Allow users to get decorative players heads with the command "/headdb".
+
+Season - 4 QOL Patch Notes
+-BetterTridents
+Tridents enchanted with Loyalty will not be lost when falling into the void.
+Tridents will have the same drop chance like in Bedrock edition, making them less rare. 
+Tridents enchanted with Impaling will cause more damage to all mobs touching water, not only to ocean mobs. 
+When throwing a trident with the left hand, it also gets picked up into the left hand again.
+Tridents enchanted with Loyalty will not be teleported by portals to avoid losing them.
+-Set Enderman Item Drop Bonus to 0.0
+-You can Pat your pets.
+-HavenBags
+Craft shulker-like bags of varying sizes bound to a player, or accessible by anyone.
+
+Season - 4 Major Patch Notes
+-LevelledMobs
+Increased Difficulty of server. RPG Styled Mobs. The higher the level, the higher the stats, the more difficult a mob is to fight. Harder, better, faster and stronger, all completely automatic! Additionally, killing higher level mobs can reward players with more item and experience drops. 
+Mobs Level Tiers
+1-2: #Green      Easy
+3-4: #Blue       Medium
+5-6: #Yellow     Hard
+7-8: #Red        Very Hard
+9-10: #Purple    TOP G
+Mobs Stage 1:
+    apply-settings:
+      minLevel: 1
+      maxLevel: 10
+      multipliers:
+        max-health: 2.5
+        attack-damage: 1.0
+        ranged-attack-damage: 1.0
+        item-drop: 3.0
+        xp-drop: 10.0
+Exception Creepers, Enderman, ETC.
+    HP Multiplier: 0.0
+Experimental Stage, maybe needs Balancing.
+-NoEndermanGriefing
+Stops Enderman Griefing
+
+Season - 4 Patch Notes
+-BetterMobs
+Allow cave spiders to spawn outside of caves.
+Allow charged creepers in the wild, without requiring a lightning strike.
+Allow (wither) skeletons to mount near spiders.
+Make Enderman protect their valuable assets, such as the end crystals and the dragon.
+Allows monsters like zombies & skeletons to slowly regenerate over time
+Allow skeleton more aware of the situation they're in.
+Allows creepers to spawn with potion effects.
+Season - 4 Update Patch Notes
+-Vessel Sword (Dropped from Wither Skeleton)
+
 Season - 4 Quick Update Patch Notes
 -VeinMiner
 Holding Crouch while using tool to breaks multiple ores/wood blocks at a time.
