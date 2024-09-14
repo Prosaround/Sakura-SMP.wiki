@@ -11,6 +11,8 @@ Recommended:
 
 [Quarrys](https://github.com/Prosaround/Sakura-SMP/wiki/Quarry)
 
+[Equipment/Accessories](https://github.com/Prosaround/Sakura-SMP/wiki/Equipment-Accessories)
+
 Check here for:
 
 [Updates](Updates)
