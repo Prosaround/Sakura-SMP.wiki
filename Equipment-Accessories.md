@@ -1,4 +1,4 @@
-Equipment GUI is in the Inventory GUI. Click to open. **DO NOT** have more than 64 stacked when you die.
+Equipment GUI is in the Inventory GUI. Click to open. **DO NOT** have more than 64 stacked when you die. Each death will give you another equipment item and to reset the amount you have is to relog into the server.
 
 ![image](https://github.com/user-attachments/assets/8d0c72eb-9035-422b-a544-7dab14b4ef03)
 
