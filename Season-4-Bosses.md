@@ -1,5 +1,7 @@
 Main:
 
+ርዪልጕቿክ (The Alien led by madness)
+
 ![image](https://github.com/user-attachments/assets/ee3dfe59-2cae-4656-af29-6c3c039d134e)
 
 Drops:
