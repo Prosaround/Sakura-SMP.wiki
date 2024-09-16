@@ -10,7 +10,7 @@ Chance: 30%
 
 Chance: 100%
 
-RARE Item:
+RARE Drop:
 
 ![image](https://github.com/user-attachments/assets/2b0cd3fd-0f1e-4965-824d-2f874aa11624)
 
