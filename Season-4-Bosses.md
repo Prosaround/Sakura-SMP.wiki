@@ -8,6 +8,8 @@ Mini Bosses:
 
 [ርቿፕዐ (The False Goddess)](https://github.com/Prosaround/Sakura-SMP/wiki/%E1%88%AD%E1%89%BF%E1%8D%95%E1%8B%90-(The-False-Goddess))
 
+[Abandoned Beast of the Moon](https://github.com/Prosaround/Sakura-SMP/wiki/(Abandoned-Beast-of-the-Moon))
+
 Credits
 
 Models by Littleroom and EliteCreatures
