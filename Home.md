@@ -5,6 +5,8 @@ This is a Private Server for my friends and I. It will be showcasing updates and
 
 Recommended:
 
+[Season 6 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-6-Bosses-(Current))
+
 [Season 5 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-5-Bosses)
 
 [Haven Bags](https://github.com/Prosaround/Sakura-SMP/wiki/Haven-Bags)
