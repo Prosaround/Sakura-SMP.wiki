@@ -6,6 +6,8 @@ Mini Bosses:
 
 [The Soul Harvester](https://github.com/Prosaround/Sakura-SMP/wiki/The-Soul-Harvester)
 
+[Terrarium Queen](https://github.com/Prosaround/Sakura-SMP/wiki/Terrarium-Queen)
+
 Credits
 
 Models by Noscy, Blocklabel and Samus2002
