@@ -1,4 +1,4 @@
-[Trade](https://github.com/Prosaround/Sakura-SMP/wiki/Trade) with [Abandoned Beast of the Moon](https://github.com/Prosaround/Sakura-SMP/wiki/(Abandoned-Beast-of-the-Moon)) Boss Drop.
+Aquired by [Trade](https://github.com/Prosaround/Sakura-SMP/wiki/Trade) with [Abandoned Beast of the Moon](https://github.com/Prosaround/Sakura-SMP/wiki/(Abandoned-Beast-of-the-Moon)) Boss Drop.
 
 Helm:
 
