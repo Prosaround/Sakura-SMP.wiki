@@ -6,7 +6,7 @@ Season 1:
 
 Season 2:
 
-![image](https://github.com/user-attachments/assets/bd64106a-b992-463a-82a8-4dbb9d026d88)
+![image](https://github.com/user-attachments/assets/83f734af-1275-48e6-adeb-b707f290812a)
 
 Season 3:
 
