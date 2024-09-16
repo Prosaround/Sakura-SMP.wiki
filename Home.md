@@ -17,6 +17,8 @@ Recommended:
 
 [Equipment/Accessories](https://github.com/Prosaround/Sakura-SMP/wiki/Equipment-Accessories)
 
+[Trades](https://github.com/Prosaround/Sakura-SMP/wiki/Trade)
+
 Check here for:
 
 [Updates](Updates)
