@@ -5,7 +5,7 @@ This is a Private Server for my friends and I. It will be showcasing updates and
 
 Recommended:
 
-[Season 4 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-4-Bosses)
+[Season 5 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-5-Bosses)
 
 [Haven Bags](https://github.com/Prosaround/Sakura-SMP/wiki/Haven-Bags)
 
@@ -16,6 +16,8 @@ Recommended:
 Check here for:
 
 [Updates](Updates)
+
+[Season 4 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-4-Bosses)
 
 [Combat Weaponry Plus](https://github.com/Prosaround/Sakura-SMP/wiki/Combat-Weaponry-Plus)
 
