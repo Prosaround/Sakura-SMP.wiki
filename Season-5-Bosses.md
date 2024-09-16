@@ -1,5 +1,7 @@
 Main:
 
+[P-3032 Oceans Enchanter](https://github.com/Prosaround/Sakura-SMP/wiki/P%E2%80%90032-Oceans-Enchanter)
+
 Mini Bosses:
 
 [Priyet (Sage of Rebirth)](https://github.com/Prosaround/Sakura-SMP/wiki/Priyet-(Sage-of-Rebirth))
