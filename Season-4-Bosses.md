@@ -4,9 +4,7 @@ Main:
 
 Mini Bosses:
 
-ርዘልልር (Cardinal Hoax)
-
-![Screenshot 2024-09-14 021747](https://github.com/user-attachments/assets/b31e46e4-648a-48d5-b00d-afb9f46df388)
+[ርዘልልር (Cardinal Hoax)](https://github.com/Prosaround/Sakura-SMP/wiki/%E1%88%AD%E1%8B%98%E1%88%8D%E1%88%8D%E1%88%AD-(Cardinal-Hoax))
 
 ርቿፕዐ (The False Goddess)
 
