@@ -19,7 +19,7 @@ Check here for:
 
 [Season 4 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-4-Bosses)
 
-[Season 1,2 and 3 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-1,-2-and-3-Bosses-(Vanilla))
+[Season 1, 2 and 3 Bosses](https://github.com/Prosaround/Sakura-SMP/wiki/Season-1,-2-and-3-Bosses-(Vanilla))
 
 [Combat Weaponry Plus](https://github.com/Prosaround/Sakura-SMP/wiki/Combat-Weaponry-Plus)
 
