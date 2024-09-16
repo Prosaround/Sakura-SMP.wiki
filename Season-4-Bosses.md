@@ -10,6 +10,8 @@ Mini Bosses:
 
 [Abandoned Beast of the Moon](https://github.com/Prosaround/Sakura-SMP/wiki/(Abandoned-Beast-of-the-Moon))
 
+[Lady Gorgon](https://github.com/Prosaround/Sakura-SMP/wiki/Lady-Gorgon)
+
 Credits
 
 Models by Littleroom and EliteCreatures
