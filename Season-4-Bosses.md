@@ -1,18 +1,6 @@
 Main:
 
-ርዪልጕቿክ (The Alien led by madness)
-
-![image](https://github.com/user-attachments/assets/ee3dfe59-2cae-4656-af29-6c3c039d134e)
-
-Drops:
-
-![image](https://github.com/user-attachments/assets/c44edda2-8fbe-4c03-8bec-502b24e5be9e)
-
-Chance: 30%
-
-![image](https://github.com/user-attachments/assets/f5a44fb1-8506-4d55-ac8d-5dda8918ac69)
-
-Chance: 100%
+[ርዪልጕቿክ (The Alien led by madness)](https://github.com/Prosaround/Sakura-SMP/wiki/%E1%88%AD%E1%8B%AA%E1%88%8D%E1%8C%95%E1%89%BF%E1%8A%AD-(The-Alien-led-by-madness))
 
 Mini Bosses:
 
