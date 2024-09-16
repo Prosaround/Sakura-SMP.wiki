@@ -12,4 +12,4 @@ Mini Bosses:
 
 Credits
 
-Models by Noscy, Blocklabel and Samus2002
+Models by Noscy, Littleroom, Blocklabel and Samus2002
