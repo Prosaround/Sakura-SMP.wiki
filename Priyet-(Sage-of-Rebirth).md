@@ -2,7 +2,7 @@
 
 Drops:
 
-![image](https://github.com/user-attachments/assets/64799121-8cf4-4d8f-a70b-0bb38b2c6d5c)
+![image](https://github.com/user-attachments/assets/e8371e60-f1e3-4fcf-a2e4-e189d7facdde)
 
 Chance: 30%
 
