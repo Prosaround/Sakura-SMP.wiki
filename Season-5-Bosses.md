@@ -8,6 +8,8 @@ Mini Bosses:
 
 [Terrarium Queen](https://github.com/Prosaround/Sakura-SMP/wiki/Terrarium-Queen)
 
+[Hand of Creation](https://github.com/Prosaround/Sakura-SMP/wiki/Hand-of-Creation)
+
 Credits
 
 Models by Noscy, Blocklabel and Samus2002
