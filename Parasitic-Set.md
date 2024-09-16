@@ -1,4 +1,4 @@
-Aquired by Trade with P-032 Oceanic Enchanter Boss Items.
+Acquired by [Trade](https://github.com/Prosaround/Sakura-SMP/wiki/Trade) with P-032 Oceanic Enchanter Boss Items.
 
 Helm:
 
