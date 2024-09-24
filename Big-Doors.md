@@ -26,7 +26,7 @@ There a other options you can choose inside the BigDoor menu. Notable ones are;
 
  - Set Auto Close Time: After clicking on the option type "/setautoclosetime (NUMBER OF SECONDS)"
 
- - Relocate Power Block: After clicking on this option you will receive a stick. Left click a Power source block (GOLD BLOCK or IRON BLOCK). Any redstone power receive to the block you chose will activate the BigDoor.
+ - Relocate Power Block: After clicking on this option you will receive a stick. Left click a Power source block (GOLD BLOCK or IRON BLOCK). Any redstone power sent to the block you chose will activate the BigDoor.
 
 
 
